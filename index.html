@@ -1,0 +1,2361 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="sunset">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Media Hub &amp; Studio | media.aimix.in</title>
+  <meta name="description" content="media.aimix.in — ব্যানার ও কভার মেকার, ফোকাস অডিও মিক্সার, ফটো ফিল্টার ও ফ্রেম স্টুডিও, অডিও-ভিডিও প্লেয়ার, কালার গ্রেডিয়েন্ট প্যাক এবং ডিজিটাল মিডিয়া কালেকশন।" />
+  <meta property="og:title" content="Media Hub &amp; Studio | media.aimix.in" />
+  <meta property="og:description" content="Creative Media Hub — Audio, Video, Graphics &amp; Instant Browser Media Studio on media.aimix.in." />
+  <meta property="og:type" content="website" />
+  <!-- Google Search Console verification meta tag pore ekhane bosaben -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Tiro+Bangla:ital@0;1&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --primary: #3730a3;
+      --primary-light: #eef2ff;
+      --hero-bg: linear-gradient(125deg, #1e1b4b 0%, #3730a3 38%, #7c3aed 72%, #ec4899 100%);
+      --btn-grad: linear-gradient(135deg, #4338ca, #7c3aed);
+      --shadow-sm: 0 4px 14px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 12px 28px rgba(15, 23, 42, 0.09);
+      --shadow-lg: 0 22px 44px rgba(15, 23, 42, 0.15);
+      --pad-x: clamp(16px, 3vw, 48px);
+      --font-en: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+      --font-bn: "Shonar Bangla", "Sonar Bangla", "Tiro Bangla", "Noto Serif Bengali", Georgia, serif;
+    }
+
+    html[data-theme="sunset"] {
+      --bg: #fff7ed;
+      --primary: #c2410c;
+      --primary-light: #ffedd5;
+      --hero-bg: linear-gradient(125deg, #7c2d12 0%, #ea580c 42%, #f59e0b 78%, #ec4899 100%);
+      --btn-grad: linear-gradient(135deg, #ea580c, #f59e0b);
+    }
+
+    html[data-theme="ocean"] {
+      --bg: #f0fdfa;
+      --primary: #0369a1;
+      --primary-light: #e0f2fe;
+      --hero-bg: linear-gradient(125deg, #0c4a6e 0%, #0284c7 40%, #0d9488 74%, #10b981 100%);
+      --btn-grad: linear-gradient(135deg, #0284c7, #0d9488);
+    }
+
+    html[data-theme="emerald"] {
+      --bg: #f0fdf4;
+      --primary: #047857;
+      --primary-light: #d1fae5;
+      --hero-bg: linear-gradient(125deg, #064e3b 0%, #059669 40%, #10b981 74%, #0d9488 100%);
+      --btn-grad: linear-gradient(135deg, #059669, #16a34a);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: "Plus Jakarta Sans", "Shonar Bangla", "Sonar Bangla", "Tiro Bangla", "Noto Serif Bengali", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow-x: hidden;
+    }
+
+    .bn {
+      font-family: var(--font-bn);
+      letter-spacing: 0.01em;
+    }
+
+    button, input, select, textarea { font-family: inherit; }
+
+    /* Full-Width Fluid Container */
+    .full-wrap {
+      width: 100%;
+      max-width: 100%;
+      padding-left: var(--pad-x);
+      padding-right: var(--pad-x);
+    }
+
+    /* Sticky Top Navbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 14px rgba(15, 23, 42, 0.04);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      min-height: 66px;
+      padding-top: 8px;
+      padding-bottom: 8px;
+      flex-wrap: wrap;
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: var(--hero-bg);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      box-shadow: 0 6px 14px rgba(234, 88, 12, 0.28);
+    }
+
+    .brand-text strong {
+      display: block;
+      font-size: 1.18rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.05;
+    }
+
+    .brand-text span {
+      font-size: 0.75rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .hub-back {
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: var(--primary-light);
+      color: var(--primary);
+      font-size: 0.8rem;
+      font-weight: 700;
+      border: 1px solid rgba(194, 65, 12, 0.16);
+      transition: transform 0.15s ease;
+    }
+
+    .hub-back:hover { transform: translateY(-1px); }
+
+    .sibling-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+
+    .sibling-links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 7px 11px;
+      border-radius: 9px;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .sibling-links a:hover {
+      background: var(--primary-light);
+      color: var(--primary);
+    }
+
+    .theme-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .dot {
+      width: 19px;
+      height: 19px;
+      border-radius: 50%;
+      border: 2px solid #ffffff;
+      cursor: pointer;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+      transition: transform 0.15s ease;
+    }
+
+    .dot:hover, .dot.active {
+      transform: scale(1.2);
+      box-shadow: 0 0 0 2px var(--primary);
+    }
+
+    .d-sunset { background: linear-gradient(135deg, #ea580c, #f59e0b); }
+    .d-royal { background: linear-gradient(135deg, #3730a3, #ec4899); }
+    .d-ocean { background: linear-gradient(135deg, #0284c7, #10b981); }
+    .d-emerald { background: linear-gradient(135deg, #059669, #84cc16); }
+
+    /* Full-Width Split Hero */
+    .hero {
+      background: var(--hero-bg);
+      color: #ffffff;
+      padding: 40px 0 52px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before,
+    .hero::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .hero::before {
+      width: 440px;
+      height: 440px;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.18), transparent 70%);
+      top: -160px;
+      right: -80px;
+    }
+
+    .hero::after {
+      width: 320px;
+      height: 320px;
+      background: radial-gradient(circle, rgba(254, 240, 138, 0.25), transparent 70%);
+      bottom: -140px;
+      left: -60px;
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.18fr 0.82fr;
+      gap: 34px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .eyebrow .pulse {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #fde047;
+      box-shadow: 0 0 0 4px rgba(253, 224, 71, 0.32);
+    }
+
+    .hero h1 {
+      font-size: clamp(1.9rem, 3.3vw, 2.95rem);
+      font-weight: 800;
+      line-height: 1.14;
+      letter-spacing: -0.025em;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 .hl {
+      background: linear-gradient(90deg, #fef08a, #fde047, #ffffff);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-bn {
+      font-size: clamp(1.14rem, 1.45vw, 1.34rem);
+      line-height: 1.58;
+      opacity: 0.96;
+      max-width: 740px;
+      margin-bottom: 22px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(110px, 1fr));
+      gap: 11px;
+      max-width: 720px;
+    }
+
+    .stat-box {
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      border-radius: 14px;
+      padding: 11px 14px;
+    }
+
+    .stat-box strong {
+      display: block;
+      font-size: 1.22rem;
+      font-weight: 800;
+      line-height: 1.15;
+    }
+
+    .stat-box span {
+      font-size: 0.88rem;
+      opacity: 0.95;
+    }
+
+    .hero-visual {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 22px;
+      padding: 14px;
+      box-shadow: 0 24px 48px rgba(15, 23, 42, 0.26);
+    }
+
+    .hero-visual svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 15px;
+    }
+
+    /* Floating Filter & Search Toolbar */
+    .toolbar-wrap {
+      margin-top: -24px;
+      position: relative;
+      z-index: 15;
+    }
+
+    .toolbar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 14px 18px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .fpill {
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--muted);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .fpill:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .fpill.active {
+      background: var(--btn-grad);
+      border-color: transparent;
+      color: #ffffff;
+      box-shadow: 0 6px 14px rgba(234, 88, 12, 0.24);
+    }
+
+    .search-box {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--surface-alt);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 7px 14px;
+      min-width: 260px;
+      flex: 0 1 380px;
+    }
+
+    .search-box:focus-within {
+      background: #ffffff;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px var(--primary-light);
+    }
+
+    .search-box input {
+      flex: 1;
+      border: none;
+      outline: none;
+      background: transparent;
+      font-size: 0.94rem;
+      color: var(--text);
+    }
+
+    /* Main Media Showcase */
+    main {
+      flex: 1;
+      padding: 38px 0 56px;
+    }
+
+    .sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .sec-head h2 {
+      font-size: clamp(1.4rem, 2.2vw, 1.95rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .sec-head p {
+      font-size: 1.08rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .sec-badge {
+      background: var(--primary-light);
+      color: var(--primary);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 800;
+    }
+
+    /* Full-Width 3x2 Desktop Media Studio Grid */
+    .media-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .media-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .media-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--c-acc);
+    }
+
+    .media-card.hidden { display: none; }
+
+    .card-art {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: var(--c-grad);
+      overflow: hidden;
+    }
+
+    .card-art svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+
+    .media-card:hover .card-art svg { transform: scale(1.04); }
+
+    .art-top {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      right: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      pointer-events: none;
+    }
+
+    .cat-tag {
+      background: rgba(255, 255, 255, 0.94);
+      color: var(--c-acc);
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .live-tag {
+      background: rgba(15, 23, 42, 0.72);
+      color: #fde047;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 800;
+    }
+
+    .card-body {
+      padding: 20px 22px 22px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+      gap: 15px;
+    }
+
+    .card-title-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+      flex-wrap: wrap;
+    }
+
+    .card-body h3 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .card-bn-sub {
+      font-size: 1.04rem;
+      font-weight: 700;
+      color: var(--c-acc);
+    }
+
+    .card-desc {
+      font-size: 1.06rem;
+      color: var(--muted);
+      line-height: 1.55;
+      margin-bottom: 12px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .tag {
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 8px;
+      background: var(--c-soft);
+      color: var(--c-acc);
+    }
+
+    .btn-open {
+      width: 100%;
+      border: none;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--c-grad);
+      color: #ffffff;
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      transition: filter 0.15s ease, transform 0.15s ease;
+    }
+
+    .btn-open:hover { filter: brightness(1.07); }
+    .btn-open:active { transform: scale(0.98); }
+
+    .empty-msg {
+      display: none;
+      text-align: center;
+      padding: 40px 20px;
+      background: var(--surface);
+      border: 2px dashed var(--border);
+      border-radius: 18px;
+      color: var(--muted);
+      font-size: 1.15rem;
+    }
+
+    /* Dedicated Custom Media Collection Band */
+    .collection-band {
+      margin-top: 46px;
+      padding: 44px 0;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .col-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .ctab {
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--muted);
+      padding: 7px 15px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .ctab.active {
+      background: var(--btn-grad);
+      color: #ffffff;
+      border-color: transparent;
+    }
+
+    .vault-empty {
+      background: var(--bg);
+      border: 2px dashed var(--border);
+      border-radius: 20px;
+      padding: 38px 22px;
+      text-align: center;
+      color: var(--muted);
+    }
+
+    .vault-empty h3 {
+      color: var(--text);
+      font-size: 1.24rem;
+      font-weight: 800;
+      margin: 8px 0 6px;
+    }
+
+    .vault-empty p {
+      font-size: 1.08rem;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .vault-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    /* Highlights Band */
+    .trust-band {
+      padding: 42px 0 10px;
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .trust-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .trust-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      color: #ffffff;
+      margin-bottom: 12px;
+    }
+
+    .trust-card h3 {
+      font-size: 1.02rem;
+      font-weight: 800;
+      margin-bottom: 5px;
+    }
+
+    .trust-card p {
+      font-size: 1.02rem;
+      color: var(--muted);
+    }
+
+    /* Interactive Studio Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(15, 23, 42, 0.68);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      overflow-y: auto;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal-box {
+      width: 100%;
+      max-width: 920px;
+      background: var(--surface);
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 28px 70px rgba(15, 23, 42, 0.38);
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      animation: popIn 0.18s ease-out;
+    }
+
+    @keyframes popIn {
+      from { opacity: 0; transform: translateY(12px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .modal-head {
+      padding: 18px 24px;
+      color: #ffffff;
+      background: var(--m-grad, var(--hero-bg));
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .modal-head h2 {
+      font-size: 1.32rem;
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    .modal-head p {
+      font-size: 1.02rem;
+      opacity: 0.94;
+    }
+
+    .modal-close {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      background: rgba(255, 255, 255, 0.18);
+      color: #ffffff;
+      font-size: 1.25rem;
+      font-weight: 800;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .modal-close:hover { background: rgba(255, 255, 255, 0.3); }
+
+    .modal-body {
+      padding: 22px 24px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    /* Controls Inside Studio Modals */
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .form-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .field label {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .field label .bn { font-size: 0.96rem; color: var(--muted); font-weight: 600; }
+
+    .inp {
+      width: 100%;
+      padding: 9px 12px;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      font-size: 0.94rem;
+      background: #ffffff;
+      color: var(--text);
+      outline: none;
+    }
+
+    .inp:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px var(--primary-light);
+    }
+
+    .m-btn {
+      border: none;
+      padding: 10px 18px;
+      border-radius: 11px;
+      background: var(--btn-grad);
+      color: #ffffff;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .m-btn:hover { filter: brightness(1.06); }
+
+    .m-sec {
+      border: 1.5px solid var(--border);
+      padding: 9px 14px;
+      border-radius: 10px;
+      background: var(--surface-alt);
+      color: var(--text);
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .m-sec:hover, .m-sec.active {
+      border-color: var(--primary);
+      color: var(--primary);
+      background: var(--primary-light);
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .panel {
+      background: var(--bg);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+    }
+
+    .canvas-stage {
+      width: 100%;
+      background: #0f172a;
+      border-radius: 14px;
+      padding: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .canvas-stage canvas {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      display: block;
+    }
+
+    .drop-zone {
+      border: 2px dashed var(--primary);
+      background: var(--primary-light);
+      border-radius: 14px;
+      padding: 20px;
+      text-align: center;
+      cursor: pointer;
+    }
+
+    .drop-zone p { font-size: 1.04rem; color: var(--primary); font-weight: 700; }
+
+    /* Ambient Audio Cards */
+    .snd-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .snd-card {
+      background: #ffffff;
+      border: 1.5px solid var(--border);
+      border-radius: 15px;
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .snd-card.playing {
+      border-color: var(--primary);
+      background: var(--primary-light);
+    }
+
+    .snd-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .snd-top strong { font-size: 1.02rem; }
+
+    /* Color Swatches */
+    .pal-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .swatch {
+      border-radius: 13px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      cursor: pointer;
+      text-align: center;
+      transition: transform 0.15s ease;
+    }
+
+    .swatch:hover { transform: translateY(-3px); }
+    .swatch-col { height: 76px; width: 100%; }
+    .swatch span {
+      display: block;
+      padding: 7px 4px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      font-family: monospace;
+    }
+
+    .grad-preview {
+      height: 110px;
+      border-radius: 15px;
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: flex-end;
+      justify-content: flex-end;
+      padding: 12px;
+    }
+
+    /* Mature Multi-Column Footer */
+    footer {
+      margin-top: auto;
+      background: #0f172a;
+      color: #cbd5e1;
+      padding: 42px 0 22px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1fr;
+      gap: 24px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .f-brand h3 {
+      color: #ffffff;
+      font-size: 1.3rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .f-brand p {
+      font-size: 1.02rem;
+      color: #94a3b8;
+      max-width: 380px;
+    }
+
+    .f-col h4 {
+      color: #ffffff;
+      font-size: 0.88rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 10px;
+    }
+
+    .f-col ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .f-col a, .f-col button {
+      text-decoration: none;
+      color: #94a3b8;
+      font-size: 0.88rem;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      text-align: left;
+    }
+
+    .f-col a:hover, .f-col button:hover { color: #ffffff; }
+
+    .footer-bottom {
+      padding-top: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.84rem;
+      color: #94a3b8;
+    }
+
+    @media (max-width: 1120px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .media-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .vault-grid, .trust-grid, .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .sibling-links { display: none; }
+    }
+
+    @media (max-width: 680px) {
+      .hero { padding: 26px 0 38px; }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .media-grid, .vault-grid, .trust-grid, .footer-grid, .form-grid, .form-grid-3, .snd-grid { grid-template-columns: 1fr; }
+      .pal-grid { grid-template-columns: repeat(2, 1fr); }
+      .search-box { width: 100%; min-width: 0; flex: 1 1 100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Top Full-Width Navbar -->
+  <header class="topbar">
+    <div class="full-wrap topbar-inner">
+      <div class="brand-group">
+        <a class="brand" href="#top">
+          <span class="brand-mark">🎧</span>
+          <span class="brand-text">
+            <strong>media.aimix.in</strong>
+            <span>Creative Media &amp; Studio Hub</span>
+          </span>
+        </a>
+        <a class="hub-back" href="https://aimix.in">&larr; Main Hub (aimix.in)</a>
+      </div>
+
+      <nav class="sibling-links" aria-label="Other aimix.in Portals">
+        <a href="https://notes.aimix.in" target="_blank" rel="noopener">Notes</a>
+        <a href="https://tools.aimix.in" target="_blank" rel="noopener">Tools</a>
+        <a href="https://apps.aimix.in" target="_blank" rel="noopener">Apps</a>
+        <a href="https://files.aimix.in" target="_blank" rel="noopener">Files</a>
+        <a href="https://movies.aimix.in" target="_blank" rel="noopener">Movies</a>
+      </nav>
+
+      <div class="theme-box" aria-label="Colour Theme">
+        <span>Theme</span>
+        <button type="button" class="dot d-sunset active" data-t="sunset" title="Sunset Amber"></button>
+        <button type="button" class="dot d-royal" data-t="royal" title="Royal Violet"></button>
+        <button type="button" class="dot d-ocean" data-t="ocean" title="Ocean Teal"></button>
+        <button type="button" class="dot d-emerald" data-t="emerald" title="Emerald Green"></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Full-Width Split Hero -->
+  <section class="hero" id="top">
+    <div class="full-wrap hero-grid">
+      <div>
+        <div class="eyebrow">
+          <span class="pulse"></span>
+          <span>media.aimix.in &bull; Audio, Video &amp; Graphics Studio</span>
+        </div>
+        <h1>Creative <span class="hl">Media Hub &amp; Instant Studio</span></h1>
+        <p class="hero-bn bn">
+          রঙিন ব্যানার ও কভার পেজ ডিজাইন, ফোকাস অডিও ও সাউন্ডস্কেপ, ফটো ফিল্টার ও ফ্রেম এডিটর, লোকাল অডিও-ভিডিও প্লেয়ার, কালার গ্রেডিয়েন্ট প্যাক এবং আপনার ডিজিটাল মিডিয়া সংগ্রহশালা — সব এক জায়গায়।
+        </p>
+        <div class="stats-grid">
+          <div class="stat-box">
+            <strong>05</strong>
+            <span class="bn">মিডিয়া স্টুডিও</span>
+          </div>
+          <div class="stat-box">
+            <strong>HD</strong>
+            <span class="bn">PNG / JPG সেভ</span>
+          </div>
+          <div class="stat-box">
+            <strong>0 Watermark</strong>
+            <span class="bn">সম্পূর্ণ ফ্রিতে</span>
+          </div>
+          <div class="stat-box">
+            <strong>100%</strong>
+            <span class="bn">ব্রাউজারেই প্রসেস</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Colourful Vector Media Studio Illustration -->
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 600 340" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="md-bg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#ffffff" stop-opacity="0.97"/>
+              <stop offset="100%" stop-color="#fff7ed" stop-opacity="0.95"/>
+            </linearGradient>
+            <linearGradient id="md-1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1e1b4b"/><stop offset="100%" stop-color="#4338ca"/></linearGradient>
+            <linearGradient id="md-2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ea580c"/><stop offset="100%" stop-color="#f59e0b"/></linearGradient>
+            <linearGradient id="md-3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#e11d48"/><stop offset="100%" stop-color="#ec4899"/></linearGradient>
+            <linearGradient id="md-4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0284c7"/><stop offset="100%" stop-color="#14b8a6"/></linearGradient>
+          </defs>
+          <rect width="600" height="340" rx="18" fill="url(#md-bg)"/>
+          <circle cx="528" cy="56" r="64" fill="#fed7aa" opacity="0.8"/>
+          <circle cx="64" cy="288" r="56" fill="#fbcfe8" opacity="0.7"/>
+
+          <!-- Left Banner Canvas Preview (Royal Blue & Gold) -->
+          <rect x="34" y="38" width="292" height="162" rx="16" fill="url(#md-1)"/>
+          <rect x="46" y="50" width="268" height="138" rx="10" fill="none" stroke="#f59e0b" stroke-width="3" stroke-dasharray="8 4"/>
+          <rect x="66" y="74" width="108" height="22" rx="11" fill="rgba(245,158,11,0.24)" stroke="#fbbf24" stroke-width="1.5"/>
+          <text x="120" y="89" text-anchor="middle" fill="#fde047" font-size="11" font-weight="800" font-family="Plus Jakarta Sans, sans-serif">HD BANNER</text>
+          <text x="66" y="130" fill="#ffffff" font-size="24" font-weight="800" font-family="Plus Jakarta Sans, sans-serif">Creative Studio</text>
+          <rect x="66" y="146" width="150" height="9" rx="4.5" fill="rgba(255,255,255,0.45)"/>
+          <circle cx="272" cy="126" r="24" fill="#f59e0b"/>
+          <text x="272" y="134" text-anchor="middle" font-size="22">🎨</text>
+
+          <!-- Right Audio Disc & Equalizer -->
+          <rect x="344" y="38" width="222" height="162" rx="16" fill="#ffffff" stroke="#fed7aa" stroke-width="2"/>
+          <circle cx="455" cy="96" r="42" fill="#0f172a" stroke="#ea580c" stroke-width="4"/>
+          <circle cx="455" cy="96" r="15" fill="#f59e0b"/>
+          <polygon points="451,89 464,96 451,103" fill="#ffffff"/>
+          <g>
+            <rect x="372" y="160" width="12" height="24" rx="6" fill="#ea580c"/>
+            <rect x="392" y="148" width="12" height="36" rx="6" fill="#f59e0b"/>
+            <rect x="412" y="154" width="12" height="30" rx="6" fill="#ec4899"/>
+            <rect x="432" y="144" width="12" height="40" rx="6" fill="#6366f1"/>
+            <rect x="452" y="152" width="12" height="32" rx="6" fill="#14b8a6"/>
+            <rect x="472" y="146" width="12" height="38" rx="6" fill="#f97316"/>
+            <rect x="492" y="156" width="12" height="28" rx="6" fill="#e11d48"/>
+            <rect x="512" y="162" width="12" height="22" rx="6" fill="#fbbf24"/>
+          </g>
+
+          <!-- Bottom Row 3 Creative Mini Cards -->
+          <rect x="34" y="218" width="166" height="86" rx="15" fill="url(#md-2)"/>
+          <text x="52" y="252" font-size="22">🖼️</text>
+          <text x="52" y="280" fill="#ffffff" font-size="14" font-weight="800" font-family="Plus Jakarta Sans, sans-serif">Photo Frames</text>
+
+          <rect x="218" y="218" width="166" height="86" rx="15" fill="url(#md-3)"/>
+          <text x="236" y="252" font-size="22">🎬</text>
+          <text x="236" y="280" fill="#ffffff" font-size="14" font-weight="800" font-family="Plus Jakarta Sans, sans-serif">Media Player</text>
+
+          <rect x="402" y="218" width="164" height="86" rx="15" fill="url(#md-4)"/>
+          <text x="420" y="252" font-size="22">🌈</text>
+          <text x="420" y="280" fill="#ffffff" font-size="14" font-weight="800" font-family="Plus Jakarta Sans, sans-serif">Color Palettes</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating Filter & Search Bar -->
+  <div class="full-wrap toolbar-wrap">
+    <div class="toolbar">
+      <div class="filter-pills" id="filterBar" role="tablist" aria-label="Media Studio Categories">
+        <button type="button" class="fpill active" data-cat="all">All Studios (6)</button>
+        <button type="button" class="fpill" data-cat="graphics">Graphics &amp; Design</button>
+        <button type="button" class="fpill" data-cat="audio">Audio &amp; Music</button>
+        <button type="button" class="fpill" data-cat="video">Video &amp; Photo</button>
+      </div>
+      <div class="search-box">
+        <span>🔎</span>
+        <input type="search" id="mediaSearch" placeholder="স্টুডিও খুঁজুন (banner, poster, audio, photo, player, color)..." />
+      </div>
+    </div>
+  </div>
+
+  <!-- Main 6 Creative Media Studio Cards -->
+  <main>
+    <section class="full-wrap" id="studios">
+      <div class="sec-head">
+        <div>
+          <h2>Creative Media Studios</h2>
+          <p class="bn">ডিজাইন, অডিও, ফটো ফ্রেম এবং লোকাল মিডিয়া প্লেয়ার — কোনো সফটওয়্যার ছাড়াই সরাসরি ব্রাউজারে ব্যবহার করুন।</p>
+        </div>
+        <span class="sec-badge" id="resultCount">Showing 6 of 6 Studios</span>
+      </div>
+
+      <div class="media-grid" id="mediaGrid">
+
+        <!-- 1. Poster & Banner Maker -->
+        <article class="media-card" data-cat="graphics" data-kw="banner poster cover thumbnail design royal blue gold png ব্যানার পোস্টার কভার ডিজাইন"
+          style="--c-grad:linear-gradient(135deg,#1e3a8a,#4338ca);--c-acc:#3730a3;--c-soft:#eef2ff;">
+          <div class="card-art">
+            <svg viewBox="0 0 480 270" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs><linearGradient id="mg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#172554"/><stop offset="100%" stop-color="#4338ca"/></linearGradient></defs>
+              <rect width="480" height="270" fill="url(#mg1)"/>
+              <rect x="44" y="42" width="392" height="186" rx="14" fill="none" stroke="#f59e0b" stroke-width="4"/>
+              <rect x="56" y="54" width="368" height="162" rx="8" fill="none" stroke="rgba(253,224,71,0.45)" stroke-width="1.5"/>
+              <text x="240" y="128" text-anchor="middle" fill="#fde047" font-size="30" font-weight="800" font-family="Plus Jakarta Sans, sans-serif">ROYAL BANNER</text>
+              <text x="240" y="160" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="600" font-family="Plus Jakarta Sans, sans-serif">PNG Cover &amp; Poster Maker</text>
+              <circle cx="76" cy="74" r="7" fill="#fbbf24"/>
+              <circle cx="404" cy="74" r="7" fill="#fbbf24"/>
+              <circle cx="76" cy="196" r="7" fill="#fbbf24"/>
+              <circle cx="404" cy="196" r="7" fill="#fbbf24"/>
+            </svg>
+            <div class="art-top"><span class="cat-tag">Design Studio</span><span class="live-tag">&bull; HD PNG</span></div>
+          </div>
+          <div class="card-body">
+            <div>
+              <div class="card-title-row">
+                <h3>Banner &amp; Cover Maker</h3>
+                <span class="card-bn-sub bn">ব্যানার ও কভার ডিজাইন</span>
+              </div>
+              <p class="card-desc bn">রয়্যাল ব্লু ও গোল্ডেন বর্ডারসহ ডিজিটাল ব্যানার, প্রোজেক্ট কভার পেজ এবং ইউটিউব থাম্বনেইল বানিয়ে HD PNG ডাউনলোড করুন।</p>
+              <div class="tags">
+                <span class="tag bn">রয়্যাল ব্লু ও গোল্ড</span>
+                <span class="tag bn">বাংলা + ইংরেজি</span>
+                <span class="tag bn">HD ডাউনলোড</span>
+              </div>
+            </div>
+            <button type="button" class="btn-open" data-studio="banner">Open Banner Maker &rarr;</button>
+          </div>
+        </article>
+
+        <!-- 2. Focus Audio & Soundscape Mixer -->
+        <article class="media-card" data-cat="audio" data-kw="audio music sound rain study focus ambient mixer equalizer অডিও মিউজিক বৃষ্টি সাউন্ড"
+          style="--c-grad:linear-gradient(135deg,#ea580c,#f59e0b);--c-acc:#ea580c;--c-soft:#fff7ed;">
+          <div class="card-art">
+            <svg viewBox="0 0 480 270" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs><linearGradient id="mg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#9a3412"/><stop offset="100%" stop-color="#f59e0b"/></linearGradient></defs>
+              <rect width="480" height="270" fill="url(#mg2)"/>
+              <circle cx="400" cy="60" r="82" fill="rgba(255,255,255,0.12)"/>
+              <rect x="74" y="64" width="332" height="146" rx="18" fill="#ffffff"/>
+              <g>
+                <rect x="108" y="130" width="18" height="54" rx="9" fill="#ea580c"/>
+                <rect x="140" y="96" width="18" height="88" rx="9" fill="#f59e0b"/>
+                <rect x="172" y="114" width="18" height="70" rx="9" fill="#ec4899"/>
+                <rect x="204" y="84" width="18" height="100" rx="9" fill="#4f46e5"/>
+                <rect x="236" y="106" width="18" height="78" rx="9" fill="#0d9488"/>
+                <rect x="268" y="92" width="18" height="92" rx="9" fill="#f97316"/>
+                <rect x="300" y="120" width="18" height="64" rx="9" fill="#e11d48"/>
+                <rect x="332" y="138" width="18" height="46" rx="9" fill="#eab308"/>
+              </g>
+            </svg>
+            <div class="art-top"><span class="cat-tag">Audio Mixer</span><span class="live-tag">&bull; Live Synth</span></div>
+          </div>
+          <div class="card-body">
+            <div>
+              <div class="card-title-row">
+                <h3>Focus Soundscapes</h3>
+                <span class="card-bn-sub bn">ফোকাস অডিও মিক্সার</span>
+              </div>
+              <p class="bn card-desc">পড়াশোনা বা কাজের সময় মন শান্ত রাখতে বৃষ্টির শব্দ, সফট বাতাস, ওয়ার্ম ড্রোন এবং মেডিটেশন টোন মিশিয়ে শুনুন।</p>
+              <div class="tags">
+                <span class="tag bn">বৃষ্টির শব্দ</span>
+                <span class="tag bn">ভলিউম মিক্সার</span>
+                <span class="tag bn">অফলাইন অডিও</span>
+              </div>
+            </div>
+            <button type="button" class="btn-open" data-studio="sound">Open Audio Mixer &rarr;</button>
+          </div>
+        </article>
+
+        <!-- 3. Photo Filter & Frame Studio -->
+        <article class="media-card" data-cat="video" data-kw="photo editor filter frame border brightness vintage image ফটো এডিটর ফিল্টার ফ্রেম ছবি"
+          style="--c-grad:linear-gradient(135deg,#9333ea,#ec4899);--c-acc:#9333ea;--c-soft:#faf5ff;">
+          <div class="card-art">
+            <svg viewBox="0 0 480 270" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs><linearGradient id="mg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#581c87"/><stop offset="100%" stop-color="#ec4899"/></linearGradient></defs>
+              <rect width="480" height="270" fill="url(#mg3)"/>
+              <rect x="116" y="42" width="248" height="186" rx="16" fill="#ffffff"/>
+              <rect x="132" y="58" width="216" height="132" rx="10" fill="#38bdf8"/>
+              <circle cx="176" cy="96" r="18" fill="#fde047"/>
+              <polygon points="132,190 198,118 250,162 288,132 348,190" fill="#10b981"/>
+              <rect x="170" y="202" width="140" height="10" rx="5" fill="#d8b4fe"/>
+            </svg>
+            <div class="art-top"><span class="cat-tag">Photo Editor</span><span class="live-tag">&bull; Filters</span></div>
+          </div>
+          <div class="card-body">
+            <div>
+              <div class="card-title-row">
+                <h3>Photo Frame &amp; Filter</h3>
+                <span class="card-bn-sub bn">ফটো ফিল্টার ও ফ্রেম</span>
+              </div>
+              <p class="card-desc bn">যেকোনো ছবির ব্রাইটনেস, কনট্রাস্ট, রঙ ও ভিন্টেজ ফিল্টার ঠিক করুন, সুন্দর রঙিন ফ্রেম ও ক্যাপশন বসিয়ে সেভ করুন।</p>
+              <div class="tags">
+                <span class="tag bn">রঙিন ফ্রেম</span>
+                <span class="tag bn">ভিন্টেজ ও B&amp;W</span>
+                <span class="tag bn">ক্যাপশন যুক্ত</span>
+              </div>
+            </div>
+            <button type="button" class="btn-open" data-studio="photo">Open Photo Studio &rarr;</button>
+          </div>
+        </article>
+
+        <!-- 4. Local Audio & Video Player -->
+        <article class="media-card" data-cat="video" data-kw="player video audio mp3 mp4 speed visualizer প্লেয়ার ভিডিও অডিও গান"
+          style="--c-grad:linear-gradient(135deg,#e11d48,#f43f5e);--c-acc:#e11d48;--c-soft:#fff1f2;">
+          <div class="card-art">
+            <svg viewBox="0 0 480 270" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs><linearGradient id="mg4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#881337"/><stop offset="100%" stop-color="#fb7185"/></linearGradient></defs>
+              <rect width="480" height="270" fill="url(#mg4)"/>
+              <rect x="76" y="48" width="328" height="174" rx="18" fill="#0f172a" stroke="rgba(255,255,255,0.4)" stroke-width="3"/>
+              <circle cx="240" cy="126" r="34" fill="#e11d48"/>
+              <polygon points="231,112 257,126 231,140" fill="#ffffff"/>
+              <rect x="104" y="184" width="272" height="8" rx="4" fill="#334155"/>
+              <rect x="104" y="184" width="160" height="8" rx="4" fill="#fbbf24"/>
+              <circle cx="264" cy="188" r="7" fill="#ffffff"/>
+            </svg>
+            <div class="art-top"><span class="cat-tag">Media Player</span><span class="live-tag">&bull; 0.5x–2x</span></div>
+          </div>
+          <div class="card-body">
+            <div>
+              <div class="card-title-row">
+                <h3>Local Media Player</h3>
+                <span class="card-bn-sub bn">অডিও ও ভিডিও প্লেয়ার</span>
+              </div>
+              <p class="card-desc bn">কম্পিউটার বা ফোনের যেকোনো MP3, WAV বা MP4 ফাইল ব্রাউজারে চালান — স্পিড কন্ট্রোল (0.5x–2x) এবং লুপ সুবিধাসহ।</p>
+              <div class="tags">
+                <span class="tag bn">MP3 ও MP4 সাপোর্ট</span>
+                <span class="tag bn">স্পিড কন্ট্রোল</span>
+                <span class="tag bn">রিপিট / লুপ</span>
+              </div>
+            </div>
+            <button type="button" class="btn-open" data-studio="player">Open Media Player &rarr;</button>
+          </div>
+        </article>
+
+        <!-- 5. Color Palette & Gradient Studio -->
+        <article class="media-card" data-cat="graphics" data-kw="color palette gradient hex css wallpaper design কালার রঙ গ্রেডিয়েন্ট ওয়ালপেপার"
+          style="--c-grad:linear-gradient(135deg,#0284c7,#0d9488);--c-acc:#0284c7;--c-soft:#e0f2fe;">
+          <div class="card-art">
+            <svg viewBox="0 0 480 270" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs><linearGradient id="mg5" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0c4a6e"/><stop offset="100%" stop-color="#14b8a6"/></linearGradient></defs>
+              <rect width="480" height="270" fill="url(#mg5)"/>
+              <rect x="64" y="54" width="64" height="162" rx="14" fill="#1e3a8a"/>
+              <rect x="136" y="54" width="64" height="162" rx="14" fill="#f59e0b"/>
+              <rect x="208" y="54" width="64" height="162" rx="14" fill="#ec4899"/>
+              <rect x="280" y="54" width="64" height="162" rx="14" fill="#10b981"/>
+              <rect x="352" y="54" width="64" height="162" rx="14" fill="#fde047"/>
+            </svg>
+            <div class="art-top"><span class="cat-tag">Color Studio</span><span class="live-tag">&bull; Hex &amp; PNG</span></div>
+          </div>
+          <div class="card-body">
+            <div>
+              <div class="card-title-row">
+                <h3>Color &amp; Gradient Studio</h3>
+                <span class="card-bn-sub bn">রঙ ও গ্রেডিয়েন্ট প্যাক</span>
+              </div>
+              <p class="card-desc bn">পোস্টার, ব্যানার ও ওয়েব ডিজাইনের জন্য সেরা কালার প্যালেট বেছে নিন, Hex/CSS কোড কপি করুন এবং HD গ্রেডিয়েন্ট ব্যাকগ্রাউন্ড সেভ করুন।</p>
+              <div class="tags">
+                <span class="tag bn">কিউরেটেড প্যালেট</span>
+                <span class="tag bn">এক-ক্লিক Hex কপি</span>
+                <span class="tag bn">HD ব্যাকগ্রাউন্ড</span>
+              </div>
+            </div>
+            <button type="button" class="btn-open" data-studio="colors">Open Color Studio &rarr;</button>
+          </div>
+        </article>
+
+        <!-- 6. Voice Recorder Studio -->
+        <article class="media-card" data-cat="audio" data-kw="voice recorder mic audio clip record download ভয়েস রেকর্ডার মাইক অডিও রেকর্ড"
+          style="--c-grad:linear-gradient(135deg,#059669,#16a34a);--c-acc:#059669;--c-soft:#ecfdf5;">
+          <div class="card-art">
+            <svg viewBox="0 0 480 270" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs><linearGradient id="mg6" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#064e3b"/><stop offset="100%" stop-color="#22c55e"/></linearGradient></defs>
+              <rect width="480" height="270" fill="url(#mg6)"/>
+              <circle cx="240" cy="128" r="78" fill="rgba(255,255,255,0.12)"/>
+              <rect x="216" y="64" width="48" height="86" rx="24" fill="#ffffff"/>
+              <path d="M196 122 a44 44 0 0 0 88 0" fill="none" stroke="#fde047" stroke-width="8" stroke-linecap="round"/>
+              <line x1="240" y1="166" x2="240" y2="196" stroke="#fde047" stroke-width="8" stroke-linecap="round"/>
+              <line x1="212" y1="196" x2="268" y2="196" stroke="#fde047" stroke-width="8" stroke-linecap="round"/>
+            </svg>
+            <div class="art-top"><span class="cat-tag">Voice Studio</span><span class="live-tag">&bull; Mic Ready</span></div>
+          </div>
+          <div class="card-body">
+            <div>
+              <div class="card-title-row">
+                <h3>Voice Recorder</h3>
+                <span class="card-bn-sub bn">অনলাইন ভয়েস রেকর্ডার</span>
+              </div>
+              <p class="card-desc bn">গল্প, ক্লাস লেকচার বা ভয়েস নোট সরাসরি ব্রাউজারে রেকর্ড করুন, সাথে সাথে শুনুন এবং অডিও ফাইল ডাউনলোড করে রাখুন।</p>
+              <div class="tags">
+                <span class="tag bn">পরিষ্কার রেকর্ডিং</span>
+                <span class="tag bn">সরাসরি প্লেব্যাক</span>
+                <span class="tag bn">অডিও ডাউনলোড</span>
+              </div>
+            </div>
+            <button type="button" class="btn-open" data-studio="recorder">Open Voice Recorder &rarr;</button>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty-msg bn" id="emptyMsg">এই নামে কোনো মিডিয়া স্টুডিও খুঁজে পাওয়া যায়নি। অন্য শব্দ লিখে চেষ্টা করুন।</div>
+    </section>
+
+    <!-- Dedicated Curated Media Collection Section (Ready for Your Links) -->
+    <section class="collection-band" id="collection">
+      <div class="full-wrap">
+        <div class="sec-head">
+          <div>
+            <h2>Featured Media Collection</h2>
+            <p class="bn">আপনার নিজস্ব অডিও ট্র্যাক, ভিডিও ক্লিপ, প্রোজেক্ট ব্যানার ও গ্রাফিক্স এখানে সাজানো থাকবে।</p>
+          </div>
+          <span class="sec-badge" id="colCount">Collection Ready</span>
+        </div>
+
+        <div class="col-tabs" id="colTabs">
+          <button type="button" class="ctab active" data-ct="all">All Media</button>
+          <button type="button" class="ctab" data-ct="audio">🎧 Audio</button>
+          <button type="button" class="ctab" data-ct="video">🎬 Video</button>
+          <button type="button" class="ctab" data-ct="graphics">🎨 Graphics &amp; Banners</button>
+        </div>
+
+        <div id="colArea"></div>
+      </div>
+    </section>
+
+    <!-- Highlights Band -->
+    <section class="trust-band full-wrap">
+      <div class="trust-grid">
+        <div class="trust-card">
+          <div class="trust-icon" style="background:linear-gradient(135deg,#1e3a8a,#4338ca);">🎨</div>
+          <h3>Zero Watermark Export</h3>
+          <p class="bn">ব্যানার, ফটো ফ্রেম বা গ্রেডিয়েন্ট ব্যাকগ্রাউন্ড — সবকিছু কোনো ওয়াটারমার্ক ছাড়াই HD কোয়ালিটিতে সেভ হয়।</p>
+        </div>
+        <div class="trust-card">
+          <div class="trust-icon" style="background:linear-gradient(135deg,#ea580c,#f59e0b);">🎧</div>
+          <h3>Offline Sound Engine</h3>
+          <p class="bn">বড় MP3 লোড না করেই ব্রাউজারের নিজস্ব অডিও ইঞ্জিনে নিরবচ্ছিন্ন ফোকাস সাউন্ড শুনুন।</p>
+        </div>
+        <div class="trust-card">
+          <div class="trust-icon" style="background:linear-gradient(135deg,#9333ea,#ec4899);">🔒</div>
+          <h3>Private Processing</h3>
+          <p class="bn">আপনার ছবি, ভয়েস বা ভিডিও কোনো সার্ভারে যায় না — সম্পূর্ণ প্রক্রিয়া আপনার ডিভাইসেই হয়।</p>
+        </div>
+        <div class="trust-card">
+          <div class="trust-icon" style="background:linear-gradient(135deg,#059669,#16a34a);">🚀</div>
+          <h3>Expandable Library</h3>
+          <p class="bn">যেকোনো সময় নিজের অডিও, ভিডিও বা গ্রাফিক্স লিংক যুক্ত করে মিডিয়া গ্যালারি বড় করতে পারবেন।</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Interactive Studio Modal -->
+  <div class="modal-backdrop" id="studioModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <div class="modal-head" id="modalHead">
+        <div>
+          <h2 id="modalTitle">Studio</h2>
+          <p class="bn" id="modalSub"></p>
+        </div>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Full-Width Mature Footer -->
+  <footer>
+    <div class="full-wrap">
+      <div class="footer-grid">
+        <div class="f-brand">
+          <h3>media.aimix.in</h3>
+          <p class="bn">ব্যানার ডিজাইন, ফোকাস অডিও, ফটো ফ্রেম, লোকাল মিডিয়া প্লেয়ার এবং ডিজিটাল মিডিয়া সংগ্রহশালার সমন্বিত ক্রিয়েটিভ হাব।</p>
+        </div>
+
+        <div class="f-col">
+          <h4>Design &amp; Photo</h4>
+          <ul>
+            <li><button type="button" data-studio="banner">Banner &amp; Cover Maker</button></li>
+            <li><button type="button" data-studio="photo">Photo Frame &amp; Filter</button></li>
+            <li><button type="button" data-studio="colors">Color &amp; Gradient Studio</button></li>
+          </ul>
+        </div>
+
+        <div class="f-col">
+          <h4>Audio &amp; Video</h4>
+          <ul>
+            <li><button type="button" data-studio="sound">Focus Soundscapes</button></li>
+            <li><button type="button" data-studio="player">Local Media Player</button></li>
+            <li><button type="button" data-studio="recorder">Voice Recorder</button></li>
+          </ul>
+        </div>
+
+        <div class="f-col">
+          <h4>aimix.in Ecosystem</h4>
+          <ul>
+            <li><a href="https://aimix.in">Main Hub (aimix.in)</a></li>
+            <li><a href="https://notes.aimix.in" target="_blank" rel="noopener">Notes Hub (notes.aimix.in)</a></li>
+            <li><a href="https://tools.aimix.in" target="_blank" rel="noopener">Web Tools (tools.aimix.in)</a></li>
+            <li><a href="https://apps.aimix.in" target="_blank" rel="noopener">Web Apps (apps.aimix.in)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2027 <strong>media.aimix.in</strong> &bull; Part of <strong>aimix.in</strong></span>
+        <span class="bn">রঙিন, দ্রুত ও সম্পূর্ণ ফ্রি ক্রিয়েটিভ মিডিয়া পোর্টাল</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  (function () {
+    function $(id) { return document.getElementById(id); }
+    function esc(s) {
+      return String(s).replace(/[&<>"']/g, function (c) {
+        return { "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c];
+      });
+    }
+    function copyText(txt, btn) {
+      var done = function () {
+        if (btn) {
+          var old = btn.textContent;
+          btn.textContent = "Copied!";
+          setTimeout(function () { btn.textContent = old; }, 1300);
+        }
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(done, function () { prompt("Copy:", txt); });
+      } else {
+        prompt("Copy:", txt);
+      }
+    }
+
+    /* ============================================================
+       CUSTOM MEDIA COLLECTION LIST (Pore notun link add korar jayga)
+       Example item format:
+       {
+         title: "School Annual Banner",
+         cat: "graphics",            // "audio", "video", or "graphics"
+         badge: "PNG • HD",
+         desc: "রয়্যাল ব্লু ও গোল্ডেন বর্ডারসহ প্রিন্ট-রেডি ব্যানার।",
+         url: "https://...",
+         actionLabel: "Open / Download"
+       }
+    ============================================================ */
+    var MEDIA_ITEMS = [];
+
+    /* ---------- Render Custom Collection ---------- */
+    var activeCol = "all";
+    function renderCollection() {
+      var list = activeCol === "all" ? MEDIA_ITEMS : MEDIA_ITEMS.filter(function (x) { return x.cat === activeCol; });
+      $("colCount").textContent = MEDIA_ITEMS.length ? (MEDIA_ITEMS.length + " Items Live") : "Ready for Uploads";
+
+      if (!list.length) {
+        $("colArea").innerHTML =
+          '<div class="vault-empty">'
+          + '<div style="font-size:2.4rem;">🎬</div>'
+          + '<h3>Your Curated Media Collection — Coming Soon</h3>'
+          + '<p class="bn">এখানে আপনার নিজের বানানো অডিও, ভিডিও ক্লিপ, প্রোজেক্ট ব্যানার ও গ্রাফিক্স লিংক যুক্ত করা হবে। ততক্ষণ উপরের ৬টি ক্রিয়েটিভ স্টুডিও ব্যবহার করে ব্যানার, ফটো ফ্রেম, অডিও ও কালার প্যালেট তৈরি করুন।</p>'
+          + '</div>';
+        return;
+      }
+
+      var grads = {
+        audio: "linear-gradient(135deg,#ea580c,#f59e0b)",
+        video: "linear-gradient(135deg,#e11d48,#f43f5e)",
+        graphics: "linear-gradient(135deg,#3730a3,#7c3aed)"
+      };
+      $("colArea").innerHTML = '<div class="vault-grid">' + list.map(function (it) {
+        var g = grads[it.cat] || grads.graphics;
+        return '<article class="media-card" style="--c-grad:' + g + ';--c-acc:#ea580c;--c-soft:#fff7ed;">'
+          + '<div style="height:8px;background:' + g + ';"></div>'
+          + '<div class="card-body"><div>'
+          + '<span class="tag" style="margin-bottom:8px;display:inline-block;">' + esc(it.badge || it.cat) + '</span>'
+          + '<h3 class="bn">' + esc(it.title) + '</h3>'
+          + '<p class="card-desc bn" style="margin-top:6px;">' + esc(it.desc || "") + '</p>'
+          + '</div>'
+          + '<a class="btn-open" style="text-decoration:none;" href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(it.actionLabel || "Open Media") + ' &rarr;</a>'
+          + '</div></article>';
+      }).join("") + '</div>';
+    }
+
+    var colBtns = $("colTabs").querySelectorAll(".ctab");
+    for (var ci = 0; ci < colBtns.length; ci++) {
+      (function (b) {
+        b.onclick = function () {
+          activeCol = b.getAttribute("data-ct");
+          for (var j = 0; j < colBtns.length; j++) colBtns[j].classList.toggle("active", colBtns[j] === b);
+          renderCollection();
+        };
+      })(colBtns[ci]);
+    }
+    renderCollection();
+
+    /* ---------- Filter & Search ---------- */
+    var cards = document.querySelectorAll(".media-card");
+    var pills = document.querySelectorAll(".fpill");
+    var searchInput = $("mediaSearch");
+    var countEl = $("resultCount");
+    var emptyEl = $("emptyMsg");
+    var activeCat = "all";
+
+    function filterStudios() {
+      var q = (searchInput.value || "").trim().toLowerCase();
+      var shown = 0;
+      for (var i = 0; i < cards.length; i++) {
+        var c = cards[i];
+        var cat = c.getAttribute("data-cat");
+        if (!cat) continue;
+        var text = (c.textContent + " " + (c.getAttribute("data-kw") || "")).toLowerCase();
+        var okCat = (activeCat === "all" || cat === activeCat);
+        var okQ = (!q || text.indexOf(q) !== -1);
+        if (okCat && okQ) { c.classList.remove("hidden"); shown++; }
+        else { c.classList.add("hidden"); }
+      }
+      countEl.textContent = "Showing " + shown + " of 6 Studios";
+      emptyEl.style.display = shown === 0 ? "block" : "none";
+    }
+
+    for (var p = 0; p < pills.length; p++) {
+      (function (btn) {
+        btn.onclick = function () {
+          activeCat = btn.getAttribute("data-cat");
+          for (var j = 0; j < pills.length; j++) pills[j].classList.toggle("active", pills[j] === btn);
+          filterStudios();
+        };
+      })(pills[p]);
+    }
+    searchInput.oninput = filterStudios;
+
+    /* ---------- Theme Switcher ---------- */
+    var dots = document.querySelectorAll("[data-t]");
+    function applyTheme(t) {
+      document.documentElement.setAttribute("data-theme", t);
+      for (var i = 0; i < dots.length; i++) {
+        dots[i].classList.toggle("active", dots[i].getAttribute("data-t") === t);
+      }
+      try { localStorage.setItem("aimix-media-theme", t); } catch (e) {}
+    }
+    for (var d = 0; d < dots.length; d++) {
+      (function (el) { el.onclick = function () { applyTheme(el.getAttribute("data-t")); }; })(dots[d]);
+    }
+    try {
+      var savedT = localStorage.getItem("aimix-media-theme");
+      if (savedT === "sunset" || savedT === "royal" || savedT === "ocean" || savedT === "emerald") applyTheme(savedT);
+    } catch (e) {}
+
+    /* ---------- Modal Core & Cleanup ---------- */
+    var modal = $("studioModal");
+    var mHead = $("modalHead");
+    var mTitle = $("modalTitle");
+    var mSub = $("modalSub");
+    var mBody = $("modalBody");
+    var cleanupFn = null;
+
+    function closeModal() {
+      if (cleanupFn) { cleanupFn(); cleanupFn = null; }
+      modal.classList.remove("open");
+      document.body.style.overflow = "";
+    }
+    $("modalClose").onclick = closeModal;
+    modal.onclick = function (e) { if (e.target === modal) closeModal(); };
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeModal(); });
+
+    /* ---------- 6 Interactive Media Studios ---------- */
+    var STUDIOS = {
+      /* 1. BANNER & COVER MAKER */
+      banner: {
+        title: "🎨 Banner & Cover Page Maker",
+        sub: "রয়্যাল ব্লু ও গোল্ডেন বর্ডারসহ ব্যানার, প্রোজেক্ট কভার বা থাম্বনেইল বানিয়ে HD PNG সেভ করুন।",
+        grad: "linear-gradient(135deg,#1e3a8a,#4338ca)",
+        render: function () {
+          var PRESETS = {
+            royal: { c1: "#0f172a", c2: "#1e3a8a", c3: "#3730a3", border: "#f59e0b", title: "#fde047", sub: "#ffffff" },
+            sunset: { c1: "#7c2d12", c2: "#ea580c", c3: "#ec4899", border: "#fef08a", title: "#ffffff", sub: "#ffedd5" },
+            emerald: { c1: "#064e3b", c2: "#059669", c3: "#0d9488", border: "#fde047", title: "#ffffff", sub: "#d1fae5" },
+            crimson: { c1: "#4c0519", c2: "#be123c", c3: "#e11d48", border: "#fbbf24", title: "#fef08a", sub: "#ffe4e6" }
+          };
+
+          mBody.innerHTML =
+            '<div class="canvas-stage"><canvas id="bnCanv" width="1280" height="720"></canvas></div>'
+            + '<div class="form-grid">'
+            + '<div class="field"><label>Main Title <span class="bn">(বড় শিরোনাম)</span></label><input type="text" id="bnTitle" class="inp" value="বার্ষিক সাংস্কৃতিক অনুষ্ঠান ২০২৭" /></div>'
+            + '<div class="field"><label>Subtitle <span class="bn">(উপ-শিরোনাম)</span></label><input type="text" id="bnSub" class="inp" value="সকল ছাত্রছাত্রী ও অভিভাবকদের আন্তরিক আমন্ত্রণ" /></div>'
+            + '</div>'
+            + '<div class="form-grid-3">'
+            + '<div class="field"><label>Top Badge <span class="bn">(উপরের লেখা)</span></label><input type="text" id="bnBadge" class="inp" value="AIMIX.IN SPECIAL" /></div>'
+            + '<div class="field"><label>Footer / Address <span class="bn">(নিচের লেখা)</span></label><input type="text" id="bnFoot" class="inp" value="media.aimix.in • ডিজিটাল পোস্টার" /></div>'
+            + '<div class="field"><label>Colour Style</label><select id="bnStyle" class="inp"><option value="royal">Royal Blue &amp; Gold</option><option value="sunset">Sunset Orange &amp; Pink</option><option value="emerald">Emerald &amp; Gold</option><option value="crimson">Royal Crimson &amp; Gold</option></select></div>'
+            + '</div>'
+            + '<div class="btn-row">'
+            + '<label style="display:inline-flex;align-items:center;gap:7px;font-weight:700;font-size:0.88rem;cursor:pointer;"><input type="checkbox" id="bnFrame" checked /> Decorative Gold Border</label>'
+            + '<button type="button" class="m-btn" id="bnDl">⬇ Download HD PNG (1280&times;720)</button>'
+            + '</div>';
+
+          function drawBanner() {
+            var cv = $("bnCanv");
+            var ctx = cv.getContext("2d");
+            var st = PRESETS[$("bnStyle").value] || PRESETS.royal;
+            var W = cv.width, H = cv.height;
+
+            var g = ctx.createLinearGradient(0, 0, W, H);
+            g.addColorStop(0, st.c1);
+            g.addColorStop(0.5, st.c2);
+            g.addColorStop(1, st.c3);
+            ctx.fillStyle = g;
+            ctx.fillRect(0, 0, W, H);
+
+            /* Soft decorative glow circles */
+            ctx.fillStyle = "rgba(255,255,255,0.07)";
+            ctx.beginPath(); ctx.arc(W - 140, 120, 220, 0, Math.PI * 2); ctx.fill();
+            ctx.beginPath(); ctx.arc(140, H - 110, 190, 0, Math.PI * 2); ctx.fill();
+
+            /* Decorative border & corner ornaments */
+            if ($("bnFrame").checked) {
+              ctx.strokeStyle = st.border;
+              ctx.lineWidth = 8;
+              ctx.strokeRect(36, 36, W - 72, H - 72);
+              ctx.lineWidth = 2.5;
+              ctx.strokeRect(54, 54, W - 108, H - 108);
+              var corners = [[54,54],[W-54,54],[54,H-54],[W-54,H-54]];
+              ctx.fillStyle = st.border;
+              for (var i = 0; i < corners.length; i++) {
+                ctx.beginPath(); ctx.arc(corners[i][0], corners[i][1], 14, 0, Math.PI * 2); ctx.fill();
+              }
+            }
+
+            ctx.textAlign = "center";
+            ctx.textBaseline = "middle";
+
+            /* Top badge pill */
+            var badge = $("bnBadge").value.trim();
+            if (badge) {
+              ctx.font = '700 24px "Plus Jakarta Sans", "Shonar Bangla", sans-serif';
+              var bw = Math.min(W - 220, ctx.measureText(badge).width + 72);
+              ctx.fillStyle = "rgba(255,255,255,0.16)";
+              ctx.fillRect((W - bw) / 2, 130, bw, 52);
+              ctx.strokeStyle = st.border;
+              ctx.lineWidth = 2;
+              ctx.strokeRect((W - bw) / 2, 130, bw, 52);
+              ctx.fillStyle = st.border;
+              ctx.fillText(badge, W / 2, 157);
+            }
+
+            /* Main title */
+            var title = $("bnTitle").value.trim() || "aimix.in";
+            ctx.fillStyle = st.title;
+            ctx.font = '800 72px "Shonar Bangla", "Tiro Bangla", "Plus Jakarta Sans", serif';
+            ctx.fillText(title, W / 2, 330, W - 180);
+
+            /* Divider line */
+            ctx.fillStyle = st.border;
+            ctx.fillRect(W / 2 - 140, 405, 280, 5);
+
+            /* Subtitle */
+            var sub = $("bnSub").value.trim();
+            if (sub) {
+              ctx.fillStyle = st.sub;
+              ctx.font = '600 38px "Shonar Bangla", "Tiro Bangla", "Plus Jakarta Sans", serif';
+              ctx.fillText(sub, W / 2, 470, W - 200);
+            }
+
+            /* Footer */
+            var foot = $("bnFoot").value.trim();
+            if (foot) {
+              ctx.fillStyle = "rgba(255,255,255,0.85)";
+              ctx.font = '600 26px "Shonar Bangla", "Plus Jakarta Sans", sans-serif';
+              ctx.fillText(foot, W / 2, H - 105, W - 200);
+            }
+          }
+
+          $("bnTitle").oninput = drawBanner;
+          $("bnSub").oninput = drawBanner;
+          $("bnBadge").oninput = drawBanner;
+          $("bnFoot").oninput = drawBanner;
+          $("bnStyle").onchange = drawBanner;
+          $("bnFrame").onchange = drawBanner;
+          $("bnDl").onclick = function () {
+            var a = document.createElement("a");
+            a.href = $("bnCanv").toDataURL("image/png");
+            a.download = "aimix-banner-hd.png";
+            a.click();
+          };
+          drawBanner();
+        }
+      },
+
+      /* 2. FOCUS AUDIO & SOUNDSCAPE MIXER (Web Audio API) */
+      sound: {
+        title: "🎧 Focus Audio & Soundscape Mixer",
+        sub: "ব্রাউজারের নিজস্ব অডিও ইঞ্জিনে বৃষ্টি, বাতাস ও শান্ত ফোকাস টোন মিশিয়ে শুনুন — ইন্টারনেট ছাড়াই চলে।",
+        grad: "linear-gradient(135deg,#ea580c,#f59e0b)",
+        render: function () {
+          var ac = null;
+          var activeNodes = {};
+          var animId = null;
+
+          var TRACKS = [
+            { id: "rain", name: "🌧️ Soft Rain (বৃষ্টির শব্দ)", type: "noise", freq: 900, q: 0.6 },
+            { id: "wind", name: "🍃 Deep Wind (শান্ত বাতাস)", type: "noise", freq: 320, q: 1.4 },
+            { id: "drone", name: "🧘 Warm Study Drone (শান্ত সুর)", type: "tone", freq: 174 },
+            { id: "focus", name: "✨ Alpha Focus Hum (মনোযোগ টোন)", type: "tone", freq: 216 }
+          ];
+
+          mBody.innerHTML =
+            '<div class="canvas-stage"><canvas id="eqCanv" width="760" height="120"></canvas></div>'
+            + '<div class="snd-grid" id="sndGrid">' + TRACKS.map(function (tr) {
+              return '<div class="snd-card" id="sc-' + tr.id + '">'
+                + '<div class="snd-top"><strong class="bn">' + tr.name + '</strong>'
+                + '<button type="button" class="m-sec" data-st="' + tr.id + '">▶ Play</button></div>'
+                + '<label style="font-size:0.78rem;color:var(--muted);font-weight:700;">Volume</label>'
+                + '<input type="range" min="0" max="100" value="45" data-sv="' + tr.id + '" />'
+                + '</div>';
+            }).join("") + '</div>'
+            + '<div class="btn-row"><button type="button" class="m-sec" id="sndStopAll">⏹ Stop All Sounds</button></div>';
+
+          function ensureAC() {
+            if (!ac) {
+              var AC = window.AudioContext || window.webkitAudioContext;
+              ac = new AC();
+            }
+            if (ac.state === "suspended") ac.resume();
+          }
+
+          function startTrack(tr) {
+            ensureAC();
+            var gain = ac.createGain();
+            var volEl = mBody.querySelector('[data-sv="' + tr.id + '"]');
+            var v = (parseInt(volEl.value, 10) || 45) / 100;
+            gain.gain.value = tr.type === "tone" ? v * 0.14 : v * 0.25;
+            gain.connect(ac.destination);
+
+            var src;
+            if (tr.type === "noise") {
+              var bufLen = ac.sampleRate * 2;
+              var buf = ac.createBuffer(1, bufLen, ac.sampleRate);
+              var data = buf.getChannelData(0);
+              var lastOut = 0;
+              for (var i = 0; i < bufLen; i++) {
+                var white = Math.random() * 2 - 1;
+                data[i] = (lastOut + (0.04 * white)) / 1.04;
+                lastOut = data[i];
+                data[i] *= 2.5;
+              }
+              src = ac.createBufferSource();
+              src.buffer = buf;
+              src.loop = true;
+              var filter = ac.createBiquadFilter();
+              filter.type = "bandpass";
+              filter.frequency.value = tr.freq;
+              filter.Q.value = tr.q;
+              src.connect(filter);
+              filter.connect(gain);
+              src.start();
+            } else {
+              src = ac.createOscillator();
+              src.type = "sine";
+              src.frequency.value = tr.freq;
+              src.connect(gain);
+              src.start();
+            }
+            activeNodes[tr.id] = { src: src, gain: gain, type: tr.type };
+            $("sc-" + tr.id).classList.add("playing");
+            mBody.querySelector('[data-st="' + tr.id + '"]').textContent = "⏸ Stop";
+          }
+
+          function stopTrack(id) {
+            var nd = activeNodes[id];
+            if (!nd) return;
+            try { nd.src.stop(); nd.src.disconnect(); nd.gain.disconnect(); } catch (e) {}
+            delete activeNodes[id];
+            var card = $("sc-" + id);
+            if (card) card.classList.remove("playing");
+            var btn = mBody.querySelector('[data-st="' + id + '"]');
+            if (btn) btn.textContent = "▶ Play";
+          }
+
+          function stopAll() {
+            Object.keys(activeNodes).forEach(stopTrack);
+          }
+
+          var tBtns = mBody.querySelectorAll("[data-st]");
+          for (var i = 0; i < tBtns.length; i++) {
+            (function (b) {
+              b.onclick = function () {
+                var id = b.getAttribute("data-st");
+                if (activeNodes[id]) stopTrack(id);
+                else {
+                  var tr = TRACKS.filter(function (x) { return x.id === id; })[0];
+                  if (tr) startTrack(tr);
+                }
+              };
+            })(tBtns[i]);
+          }
+
+          var vSliders = mBody.querySelectorAll("[data-sv]");
+          for (var s = 0; s < vSliders.length; s++) {
+            (function (sl) {
+              sl.oninput = function () {
+                var id = sl.getAttribute("data-sv");
+                var nd = activeNodes[id];
+                if (nd) {
+                  var v = (parseInt(sl.value, 10) || 0) / 100;
+                  nd.gain.gain.value = nd.type === "tone" ? v * 0.14 : v * 0.25;
+                }
+              };
+            })(vSliders[s]);
+          }
+
+          $("sndStopAll").onclick = stopAll;
+
+          /* Animated equalizer visual */
+          var phase = 0;
+          function drawEq() {
+            var cv = $("eqCanv");
+            if (!cv) return;
+            var ctx = cv.getContext("2d");
+            var W = cv.width, H = cv.height;
+            ctx.fillStyle = "#0f172a";
+            ctx.fillRect(0, 0, W, H);
+            var activeCount = Object.keys(activeNodes).length;
+            var bars = 32;
+            var gap = 8;
+            var bw = (W - gap * (bars + 1)) / bars;
+            phase += activeCount > 0 ? 0.1 : 0.02;
+            for (var i = 0; i < bars; i++) {
+              var h = activeCount > 0
+                ? (22 + Math.abs(Math.sin(phase + i * 0.45)) * (H - 36))
+                : (10 + Math.abs(Math.sin(phase + i * 0.3)) * 14);
+              var grad = ctx.createLinearGradient(0, H - h, 0, H);
+              grad.addColorStop(0, "#fde047");
+              grad.addColorStop(0.5, "#f97316");
+              grad.addColorStop(1, "#ec4899");
+              ctx.fillStyle = grad;
+              ctx.fillRect(gap + i * (bw + gap), H - h, bw, h);
+            }
+            animId = requestAnimationFrame(drawEq);
+          }
+          drawEq();
+
+          cleanupFn = function () {
+            if (animId) cancelAnimationFrame(animId);
+            stopAll();
+            if (ac) { try { ac.close(); } catch (e) {} ac = null; }
+          };
+        }
+      },
+
+      /* 3. PHOTO FILTER & FRAME STUDIO */
+      photo: {
+        title: "🖼️ Photo Filter & Frame Studio",
+        sub: "যেকোনো ছবি আপলোড করে ফিল্টার, সুন্দর ফ্রেম ও ক্যাপশন যুক্ত করে HD ডাউনলোড করুন।",
+        grad: "linear-gradient(135deg,#9333ea,#ec4899)",
+        render: function () {
+          mBody.innerHTML =
+            '<label class="drop-zone" for="phFile">'
+            + '<p class="bn">📂 এখানে ক্লিক করে আপনার ছবি (JPG / PNG) বেছে নিন</p>'
+            + '<input type="file" id="phFile" accept="image/*" style="display:none;" />'
+            + '</label>'
+            + '<div class="canvas-stage" id="phWrap" style="display:none;"><canvas id="phCanv"></canvas></div>'
+            + '<div class="form-grid-3">'
+            + '<div class="field"><label>Brightness: <span id="pBrV">100</span>%</label><input type="range" id="pBr" min="50" max="150" value="100" /></div>'
+            + '<div class="field"><label>Contrast: <span id="pCoV">100</span>%</label><input type="range" id="pCo" min="50" max="160" value="100" /></div>'
+            + '<div class="field"><label>Saturation: <span id="pSaV">100</span>%</label><input type="range" id="pSa" min="0" max="180" value="100" /></div>'
+            + '</div>'
+            + '<div class="form-grid-3">'
+            + '<div class="field"><label>Preset Filter</label><select id="pFilt" class="inp"><option value="none">Normal</option><option value="grayscale">Black &amp; White</option><option value="sepia">Warm Vintage</option></select></div>'
+            + '<div class="field"><label>Frame Colour</label><select id="pFrame" class="inp"><option value="#ffffff">Classic White Polaroid</option><option value="#1e3a8a">Royal Blue &amp; Gold</option><option value="#0f172a">Cinema Dark</option><option value="none">No Frame</option></select></div>'
+            + '<div class="field"><label>Bottom Caption <span class="bn">(ক্যাপশন)</span></label><input type="text" id="pCap" class="inp" placeholder="যেমন: সুন্দর মুহূর্ত ২০২৭" /></div>'
+            + '</div>'
+            + '<div class="btn-row">'
+            + '<button type="button" class="m-btn" id="phDl" disabled>⬇ Download Framed Photo</button>'
+            + '<button type="button" class="m-sec" id="phReset">↺ Reset Filters</button>'
+            + '</div>';
+
+          var img = null;
+          function renderPhoto() {
+            if (!img) return;
+            $("phWrap").style.display = "flex";
+            $("phDl").disabled = false;
+            var cv = $("phCanv");
+            var maxSide = 1000;
+            var iw = img.width, ih = img.height;
+            if (iw > maxSide || ih > maxSide) {
+              var ratio = Math.min(maxSide / iw, maxSide / ih);
+              iw = Math.round(iw * ratio);
+              ih = Math.round(ih * ratio);
+            }
+            var fr = $("pFrame").value;
+            var pad = fr === "none" ? 0 : Math.max(24, Math.round(iw * 0.045));
+            var cap = $("pCap").value.trim();
+            var botExtra = fr === "none" ? 0 : (cap ? Math.max(54, Math.round(iw * 0.08)) : pad);
+
+            cv.width = iw + pad * 2;
+            cv.height = ih + pad + botExtra;
+            var ctx = cv.getContext("2d");
+
+            if (fr !== "none") {
+              ctx.fillStyle = fr;
+              ctx.fillRect(0, 0, cv.width, cv.height);
+              if (fr === "#1e3a8a") {
+                ctx.strokeStyle = "#f59e0b";
+                ctx.lineWidth = 6;
+                ctx.strokeRect(10, 10, cv.width - 20, cv.height - 20);
+              }
+            }
+
+            var br = $("pBr").value, co = $("pCo").value, sa = $("pSa").value, pf = $("pFilt").value;
+            $("pBrV").textContent = br; $("pCoV").textContent = co; $("pSaV").textContent = sa;
+            var filtStr = "brightness(" + br + "%) contrast(" + co + "%) saturate(" + sa + "%)";
+            if (pf === "grayscale") filtStr += " grayscale(100%)";
+            if (pf === "sepia") filtStr += " sepia(75%)";
+
+            ctx.save();
+            ctx.filter = filtStr;
+            ctx.drawImage(img, pad, pad, iw, ih);
+            ctx.restore();
+
+            if (cap && fr !== "none") {
+              ctx.fillStyle = fr === "#ffffff" ? "#0f172a" : "#fde047";
+              ctx.font = '700 ' + Math.max(22, Math.round(iw * 0.036)) + 'px "Shonar Bangla", "Plus Jakarta Sans", sans-serif';
+              ctx.textAlign = "center";
+              ctx.textBaseline = "middle";
+              ctx.fillText(cap, cv.width / 2, pad + ih + botExtra / 2, cv.width - 40);
+            }
+          }
+
+          $("phFile").onchange = function (e) {
+            var file = e.target.files && e.target.files[0];
+            if (!file) return;
+            var reader = new FileReader();
+            reader.onload = function (ev) {
+              var im = new Image();
+              im.onload = function () { img = im; renderPhoto(); };
+              im.src = ev.target.result;
+            };
+            reader.readAsDataURL(file);
+          };
+
+          ["pBr", "pCo", "pSa", "pCap"].forEach(function (id) { $(id).oninput = renderPhoto; });
+          ["pFilt", "pFrame"].forEach(function (id) { $(id).onchange = renderPhoto; });
+          $("phReset").onclick = function () {
+            $("pBr").value = 100; $("pCo").value = 100; $("pSa").value = 100;
+            $("pFilt").value = "none"; $("pFrame").value = "#ffffff"; $("pCap").value = "";
+            renderPhoto();
+          };
+          $("phDl").onclick = function () {
+            if (!img) return;
+            var a = document.createElement("a");
+            a.href = $("phCanv").toDataURL("image/jpeg", 0.92);
+            a.download = "aimix-framed-photo.jpg";
+            a.click();
+          };
+        }
+      },
+
+      /* 4. LOCAL AUDIO & VIDEO PLAYER */
+      player: {
+        title: "🎬 Local Audio & Video Player",
+        sub: "আপনার ডিভাইসের যেকোনো MP3, WAV বা MP4 ফাইল স্পিড কন্ট্রোল ও লুপ সুবিধাসহ চালান।",
+        grad: "linear-gradient(135deg,#e11d48,#f43f5e)",
+        render: function () {
+          var objUrl = null;
+          mBody.innerHTML =
+            '<label class="drop-zone" for="plFile">'
+            + '<p class="bn">📂 ক্লিক করে আপনার অডিও (MP3/WAV) বা ভিডিও (MP4/WebM) ফাইল বেছে নিন</p>'
+            + '<input type="file" id="plFile" accept="audio/*,video/*" style="display:none;" />'
+            + '</label>'
+            + '<div class="panel" id="plStage" style="text-align:center;">'
+            + '<p class="bn" style="color:var(--muted);">ফাইল নির্বাচন করলে এখানে প্লেয়ার চালু হয়ে যাবে।</p>'
+            + '</div>'
+            + '<div class="btn-row" id="plCtrl" style="display:none;justify-content:space-between;">'
+            + '<div class="btn-row">'
+            + '<span style="font-size:0.84rem;font-weight:700;">Speed:</span>'
+            + '<button type="button" class="m-sec" data-sp="0.75">0.75x</button>'
+            + '<button type="button" class="m-sec active" data-sp="1">1x</button>'
+            + '<button type="button" class="m-sec" data-sp="1.25">1.25x</button>'
+            + '<button type="button" class="m-sec" data-sp="1.5">1.5x</button>'
+            + '<button type="button" class="m-sec" data-sp="2">2x</button>'
+            + '</div>'
+            + '<label style="display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:0.86rem;cursor:pointer;"><input type="checkbox" id="plLoop" /> Loop / Repeat</label>'
+            + '</div>';
+
+          var activeEl = null;
+          $("plFile").onchange = function (e) {
+            var file = e.target.files && e.target.files[0];
+            if (!file) return;
+            if (objUrl) URL.revokeObjectURL(objUrl);
+            objUrl = URL.createObjectURL(file);
+            var isVid = file.type.indexOf("video") === 0;
+            $("plStage").innerHTML =
+              '<p style="font-weight:800;margin-bottom:10px;word-break:break-all;">' + esc(file.name) + '</p>'
+              + (isVid
+                ? '<video id="plMedia" controls style="width:100%;max-height:360px;border-radius:12px;background:#000;" src="' + objUrl + '"></video>'
+                : '<audio id="plMedia" controls style="width:100%;" src="' + objUrl + '"></audio>');
+            activeEl = $("plMedia");
+            $("plCtrl").style.display = "flex";
+            activeEl.loop = $("plLoop").checked;
+          };
+
+          var spBtns = mBody.querySelectorAll("[data-sp]");
+          for (var i = 0; i < spBtns.length; i++) {
+            (function (b) {
+              b.onclick = function () {
+                for (var j = 0; j < spBtns.length; j++) spBtns[j].classList.toggle("active", spBtns[j] === b);
+                if (activeEl) activeEl.playbackRate = parseFloat(b.getAttribute("data-sp")) || 1;
+              };
+            })(spBtns[i]);
+          }
+          $("plLoop").onchange = function () { if (activeEl) activeEl.loop = $("plLoop").checked; };
+
+          cleanupFn = function () {
+            if (activeEl) { try { activeEl.pause(); } catch (e) {} }
+            if (objUrl) { URL.revokeObjectURL(objUrl); objUrl = null; }
+          };
+        }
+      },
+
+      /* 5. COLOR PALETTE & GRADIENT STUDIO */
+      colors: {
+        title: "🌈 Color Palette & Gradient Studio",
+        sub: "ব্যানার ও গ্রাফিক্সের জন্য রঙের Hex কোড কপি করুন এবং HD গ্রেডিয়েন্ট ব্যাকগ্রাউন্ড ডাউনলোড করুন।",
+        grad: "linear-gradient(135deg,#0284c7,#0d9488)",
+        render: function () {
+          var PALETTES = [
+            { name: "Royal Blue & Gold", cols: ["#0F172A", "#1E3A8A", "#3730A3", "#F59E0B", "#FDE047"] },
+            { name: "Sunset Festive", cols: ["#7C2D12", "#E11D48", "#EA580C", "#F59E0B", "#FEF08A"] },
+            { name: "Ocean Breeze", cols: ["#0C4A6E", "#0284C7", "#0D9488", "#10B981", "#CCFBF1"] },
+            { name: "Bangla Heritage", cols: ["#7F1D1D", "#DC2626", "#D97706", "#FEF3C7", "#14532D"] }
+          ];
+          var pIdx = 0;
+
+          mBody.innerHTML =
+            '<div class="btn-row" id="palTabs">' + PALETTES.map(function (p, i) {
+              return '<button type="button" class="m-sec ' + (i === 0 ? "active" : "") + '" data-pi="' + i + '">' + p.name + '</button>';
+            }).join("") + '</div>'
+            + '<div class="pal-grid" id="palSwatches"></div>'
+            + '<div class="panel">'
+            + '<h4 style="margin-bottom:10px;">Custom HD Gradient Wallpaper</h4>'
+            + '<div class="grad-preview" id="grBox"><span id="grCode" style="background:rgba(15,23,42,0.75);color:#fff;padding:5px 10px;border-radius:8px;font-size:0.78rem;font-family:monospace;"></span></div>'
+            + '<div class="form-grid-3" style="margin-top:12px;">'
+            + '<div class="field"><label>Color 1</label><input type="color" id="grC1" value="#1e3a8a" style="height:42px;width:100%;border:none;border-radius:8px;cursor:pointer;" /></div>'
+            + '<div class="field"><label>Color 2</label><input type="color" id="grC2" value="#f59e0b" style="height:42px;width:100%;border:none;border-radius:8px;cursor:pointer;" /></div>'
+            + '<div class="field"><label>Angle: <span id="grAngV">135</span>&deg;</label><input type="range" id="grAng" min="0" max="360" value="135" style="margin-top:10px;" /></div>'
+            + '</div>'
+            + '<div class="btn-row" style="margin-top:12px;">'
+            + '<button type="button" class="m-sec" id="grCopy">Copy CSS</button>'
+            + '<button type="button" class="m-btn" id="grDl">⬇ Download HD PNG (1920&times;1080)</button>'
+            + '</div></div>';
+
+          function drawSwatches() {
+            var cols = PALETTES[pIdx].cols;
+            $("palSwatches").innerHTML = cols.map(function (hex) {
+              return '<div class="swatch" data-hex="' + hex + '" title="Click to copy">'
+                + '<div class="swatch-col" style="background:' + hex + ';"></div>'
+                + '<span>' + hex + '</span></div>';
+            }).join("");
+            var sw = $("palSwatches").querySelectorAll(".swatch");
+            for (var i = 0; i < sw.length; i++) {
+              (function (el) {
+                el.onclick = function () {
+                  var hex = el.getAttribute("data-hex");
+                  copyText(hex, el.querySelector("span"));
+                };
+              })(sw[i]);
+            }
+          }
+
+          function drawGrad() {
+            var c1 = $("grC1").value, c2 = $("grC2").value, ang = $("grAng").value;
+            $("grAngV").textContent = ang;
+            var css = "linear-gradient(" + ang + "deg, " + c1 + ", " + c2 + ")";
+            $("grBox").style.background = css;
+            $("grCode").textContent = css;
+          }
+
+          var pb = $("palTabs").querySelectorAll("[data-pi]");
+          for (var i = 0; i < pb.length; i++) {
+            (function (b) {
+              b.onclick = function () {
+                pIdx = parseInt(b.getAttribute("data-pi"), 10) || 0;
+                for (var j = 0; j < pb.length; j++) pb[j].classList.toggle("active", pb[j] === b);
+                $("grC1").value = PALETTES[pIdx].cols[1];
+                $("grC2").value = PALETTES[pIdx].cols[3];
+                drawSwatches();
+                drawGrad();
+              };
+            })(pb[i]);
+          }
+
+          $("grC1").oninput = drawGrad;
+          $("grC2").oninput = drawGrad;
+          $("grAng").oninput = drawGrad;
+          $("grCopy").onclick = function () { copyText("background: " + $("grCode").textContent + ";", $("grCopy")); };
+          $("grDl").onclick = function () {
+            var cv = document.createElement("canvas");
+            cv.width = 1920; cv.height = 1080;
+            var ctx = cv.getContext("2d");
+            var rad = (parseInt($("grAng").value, 10) || 135) * Math.PI / 180;
+            var x1 = 960 - Math.cos(rad) * 960, y1 = 540 - Math.sin(rad) * 540;
+            var x2 = 960 + Math.cos(rad) * 960, y2 = 540 + Math.sin(rad) * 540;
+            var g = ctx.createLinearGradient(x1, y1, x2, y2);
+            g.addColorStop(0, $("grC1").value);
+            g.addColorStop(1, $("grC2").value);
+            ctx.fillStyle = g;
+            ctx.fillRect(0, 0, 1920, 1080);
+            var a = document.createElement("a");
+            a.href = cv.toDataURL("image/png");
+            a.download = "aimix-gradient-hd.png";
+            a.click();
+          };
+          drawSwatches();
+          drawGrad();
+        }
+      },
+
+      /* 6. VOICE RECORDER STUDIO */
+      recorder: {
+        title: "🎙️ Online Voice Recorder",
+        sub: "মাইক্রোফোন ব্যবহার করে পরিষ্কার অডিও রেকর্ড করুন, শুনুন এবং ফাইল হিসেবে সেভ করুন।",
+        grad: "linear-gradient(135deg,#059669,#16a34a)",
+        render: function () {
+          var mr = null, stream = null, chunks = [], iv = null, secs = 0, recUrl = null;
+          mBody.innerHTML =
+            '<div class="panel" style="text-align:center;padding:28px;">'
+            + '<div style="font-size:2.6rem;" id="rcIcon">🎙️</div>'
+            + '<div style="font-size:2.2rem;font-weight:800;margin:8px 0;" id="rcTime">00:00</div>'
+            + '<p class="bn" id="rcStat" style="color:var(--muted);margin-bottom:16px;">রেকর্ডিং শুরু করতে নিচের বাটনে ক্লিক করুন (মাইক্রোফোন পারমিশন দিতে হবে)।</p>'
+            + '<div class="btn-row" style="justify-content:center;">'
+            + '<button type="button" class="m-btn" id="rcStart">🔴 Start Recording</button>'
+            + '<button type="button" class="m-sec" id="rcStop" disabled>⏹ Stop</button>'
+            + '</div></div>'
+            + '<div class="panel" id="rcOut" style="display:none;text-align:center;"></div>';
+
+          function fmtT(s) {
+            var m = Math.floor(s / 60), r = s % 60;
+            return (m < 10 ? "0" : "") + m + ":" + (r < 10 ? "0" : "") + r;
+          }
+
+          function stopAllRec() {
+            if (iv) { clearInterval(iv); iv = null; }
+            if (mr && mr.state !== "inactive") { try { mr.stop(); } catch (e) {} }
+            if (stream) {
+              stream.getTracks().forEach(function (t) { t.stop(); });
+              stream = null;
+            }
+          }
+
+          $("rcStart").onclick = function () {
+            if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+              $("rcStat").textContent = "এই ব্রাউজারে মাইক্রোফোন রেকর্ডিং সাপোর্ট নেই (HTTPS লিংকে চেষ্টা করুন)।";
+              return;
+            }
+            navigator.mediaDevices.getUserMedia({ audio: true }).then(function (st) {
+              stream = st;
+              chunks = [];
+              secs = 0;
+              $("rcTime").textContent = "00:00";
+              mr = new MediaRecorder(st);
+              mr.ondataavailable = function (e) { if (e.data && e.data.size > 0) chunks.push(e.data); };
+              mr.onstop = function () {
+                if (!chunks.length) return;
+                if (recUrl) URL.revokeObjectURL(recUrl);
+                var blob = new Blob(chunks, { type: "audio/webm" });
+                recUrl = URL.createObjectURL(blob);
+                $("rcOut").style.display = "block";
+                $("rcOut").innerHTML =
+                  '<audio controls src="' + recUrl + '" style="width:100%;margin-bottom:12px;"></audio>'
+                  + '<a class="m-btn" href="' + recUrl + '" download="aimix-voice-note.webm">⬇ Download Audio Recording</a>';
+              };
+              mr.start();
+              $("rcStart").disabled = true;
+              $("rcStop").disabled = false;
+              $("rcStat").textContent = "রেকর্ডিং চলছে...";
+              iv = setInterval(function () { secs++; $("rcTime").textContent = fmtT(secs); }, 1000);
+            }).catch(function () {
+              $("rcStat").textContent = "মাইক্রোফোন পারমিশন পাওয়া যায়নি। ব্রাউজার সেটিংস থেকে Allow করুন।";
+            });
+          };
+
+          $("rcStop").onclick = function () {
+            stopAllRec();
+            $("rcStart").disabled = false;
+            $("rcStop").disabled = true;
+            $("rcStat").textContent = "রেকর্ডিং সম্পন্ন হয়েছে! নিচে শুনুন বা ডাউনলোড করুন।";
+          };
+
+          cleanupFn = function () {
+            stopAllRec();
+            if (recUrl) { URL.revokeObjectURL(recUrl); recUrl = null; }
+          };
+        }
+      }
+    };
+
+    function openStudio(id) {
+      var st = STUDIOS[id];
+      if (!st) return;
+      if (cleanupFn) { cleanupFn(); cleanupFn = null; }
+      mHead.style.setProperty("--m-grad", st.grad);
+      mTitle.textContent = st.title;
+      mSub.textContent = st.sub;
+      mBody.innerHTML = "";
+      st.render();
+      modal.classList.add("open");
+      document.body.style.overflow = "hidden";
+      try { history.replaceState(null, "", "#" + id); } catch (e) {}
+    }
+
+    var triggers = document.querySelectorAll("[data-studio]");
+    for (var i = 0; i < triggers.length; i++) {
+      (function (btn) {
+        btn.onclick = function () { openStudio(btn.getAttribute("data-studio")); };
+      })(triggers[i]);
+    }
+
+    var h = (location.hash || "").replace(/^#/, "");
+    if (STUDIOS[h]) openStudio(h);
+  })();
+  </script>
+</body>
+</html>
